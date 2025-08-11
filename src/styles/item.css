@@ -1,0 +1,16 @@
+.todo-item__container {
+    padding: 1rem;
+    flex-basis: 100%;
+    flex-shrink: 1;
+    border-radius: 3px;
+    box-shadow: 0 0 2px 0 var(--secondary-color);
+}
+.todo-item__container .todo-item__field {
+    gap: .5rem;
+    display: flex;
+    align-items: center;
+}
+.todo-item__container .todo-item__field input {
+    width: 15px;
+    height: 15px;
+}

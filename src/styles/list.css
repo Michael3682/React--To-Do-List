@@ -1,0 +1,6 @@
+.todo-items__container {
+    gap: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 400px;
+}

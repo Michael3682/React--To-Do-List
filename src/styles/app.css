@@ -1,0 +1,21 @@
+.todo-app__container {
+    gap: 5rem;
+    width: 100%;
+    display: flex;
+    position: relative;
+    align-items: center;
+    flex-direction: column;
+}
+.todo-app__container .todo-app__contents {
+    gap: 3rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.todo-app__container .todo-app__title {
+    margin: 0;
+    width: 100%;
+    padding: .5rem 0;
+    text-align: center;
+}
